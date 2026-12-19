@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #fbf8f3;
+    color: #1a1513;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #fbf8f3;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+}
+
+/* Subtle luxury film grain overlay */
+.grain-overlay {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  opacity: 0.028;
+  background-image: radial-gradient(#1a1513 0.5px, transparent 0.5px);
+  background-size: 4px 4px;
+}
+
+/* Editorial gold shimmer text */
+.text-gold-shimmer {
+  background: linear-gradient(
+    110deg,
+    #b5935a 0%,
+    #e5cc99 35%,
+    #b5935a 55%,
+    #d4b782 80%,
+    #b5935a 100%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer 7s linear infinite;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f3ede3;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b5935a;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #5e2331;
+}
+
+/* Refined underline link */
+.luxe-link {
+  position: relative;
+  display: inline-block;
+}
+
+.luxe-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  height: 1px;
+  width: 100%;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.luxe-link:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}

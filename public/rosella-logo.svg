@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" fill="none">
+  <rect width="240" height="240" fill="#1A1513" rx="120"/>
+  <!-- Outer decorative ring -->
+  <circle cx="120" cy="120" r="102" stroke="#B5935A" stroke-width="1.2" stroke-opacity="0.85"/>
+  <circle cx="120" cy="120" r="95" stroke="#B5935A" stroke-width="0.6" stroke-opacity="0.45"/>
+  <!-- Top diamond star -->
+  <path d="M120 34L123 41L130 44L123 47L120 54L117 47L110 44L117 41L120 34Z" fill="#B5935A"/>
+  <!-- Architectural arch -->
+  <path d="M78 158V108C78 78 100 62 120 56C140 62 162 78 162 108V158" stroke="#B5935A" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- Botanical rose bloom -->
+  <path d="M120 74C106 82 99 98 106 112C111 122 129 122 134 112C141 98 134 82 120 74Z" stroke="#E8CFC7" stroke-width="1.35" stroke-linejoin="round"/>
+  <path d="M120 82C112 88 109 98 113 107C116 113 124 113 127 107C131 98 128 88 120 82Z" stroke="#B5935A" stroke-width="1.15" stroke-linejoin="round"/>
+  <path d="M105 97C95 95 90 105 96 114C101 121 112 122 120 120" stroke="#E8CFC7" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M135 97C145 95 150 105 144 114C139 121 128 122 120 120" stroke="#E8CFC7" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- Stem and leaves -->
+  <path d="M120 120V162" stroke="#B5935A" stroke-width="1.25" stroke-linecap="round"/>
+  <path d="M120 140C109 138 101 131 99 125C108 126 116 131 120 140Z" stroke="#B5935A" stroke-width="1.15" stroke-linejoin="round"/>
+  <path d="M120 146C131 144 139 137 141 131C132 132 124 137 120 146Z" stroke="#B5935A" stroke-width="1.15" stroke-linejoin="round"/>
+  <!-- Wordmark -->
+  <text x="120" y="186" text-anchor="middle" fill="#FBF8F3" font-family="Georgia, serif" font-size="18" letter-spacing="7">ROSELLA</text>
+  <text x="120" y="202" text-anchor="middle" fill="#B5935A" font-family="sans-serif" font-size="7" letter-spacing="4.5">DUBAI</text>
+</svg>
